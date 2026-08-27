@@ -2,8 +2,7 @@
 
 A web-based platform for conflict-free scheduling of campus infrastructure and
 institutional events, using adaptive priority-based resource allocation and
-role-based approvals. Built as a III B.Tech mini project (Batch-11),
-Dept. of Data Science and Cybersecurity, MLRIT.
+role-based approvals.
 
 **Design:** [Figma](https://www.figma.com/design/yDApI1QkqlQ2l0uu0zXURc/Adaptive-slot-scheduling-system)
 
@@ -135,15 +134,6 @@ server/
   database file between requests. Set the start command to
   `npm --prefix server start` (or deploy the `server/` folder as its own
   service) and note the URL it gives you to use as `VITE_API_URL`.
-
-## Team
-
-- Dammangari Anjali (23R21A6777)
-- Nagula Rachana (23R21A67A6)
-- N Manikanta (23R21A67A4)
-
-Under the guidance of **Ms. N. Baby Rani**, Assistant Professor,
-Dept. of Data Science, MLRIT.
 
 ## Credits
 
